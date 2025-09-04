@@ -1,0 +1,57 @@
+#top{
+    text-align: center;
+    font-size: 3.5rem;
+    background-color: #bb600a;
+    padding: 5px;
+
+    
+}
+
+
+
+
+.blog .post h2 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+
+.blog > .post {
+  padding: 15px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+
+.post + .post {
+  border-top: 3px solid #444;
+  padding-top: 20px;
+}
+
+
+.post ~ .post {
+  background-color: #f9f9f9;
+}
+
+
+.post .read-more {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+.post .read-more:hover {
+  text-decoration: underline;
+  color: #005999;
+}
+
+
+.post:first-of-type {
+  background-color: #ffe9de;
+  border: 2px solid #cc4100;
+  margin-top: 2rem;
+}
+
+
+
+
